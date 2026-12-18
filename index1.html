@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Odonto Vitta | Clínica Odontológica em Amargosa</title>
+  <meta name="description" content="Cuidado odontológico completo em Amargosa. Solicite sua avaliação na Odonto Vitta e continue o atendimento pelo WhatsApp.">
+  <meta name="theme-color" content="#124c63">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="assets/odonto-vitta-logo.jpg">
+  <link rel="stylesheet" href="css/style.css?v=6">
+  
+  <meta property="og:title" content="Odonto Vitta | Clínica Odontológica em Amargosa" />
+  <meta property="og:description" content="Cuidado odontológico completo em Amargosa. Solicite sua avaliação na Odonto Vitta e continue o atendimento pelo WhatsApp.">
+  <meta property="og:image" content="https://odontovitta.bacuridigital.com/assets/odonto-vitta-logo.jpg" />
+  <meta property="og:url" content="https://odontovitta.bacuridigital.com" />
+
+
+  <style id="odonto-brand-effects">
+    .ov-logo-effect {
+      display: inline-flex;
+      position: relative;
+      flex-shrink: 0;
+      overflow: hidden;
+      isolation: isolate;
+      border-radius: 12px;
+      vertical-align: middle;
+    }
+    .ov-logo-effect--arch { border-radius: 24px; }
+    .ov-logo-effect > img { display: block; }
+    .ov-logo-effect::after {
+      content: "";
+      position: absolute;
+      inset: -30% -60%;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(110deg,
+        transparent 38%, rgba(255,255,255,.12) 43%,
+        rgba(255,255,255,.82) 50%, rgba(120,221,246,.24) 55%,
+        transparent 62%);
+      opacity: 0;
+      transform: translateX(-80%);
+    }
+    .ov-logo-effect.ov-logo-entered {
+      animation: ov-logo-entrance 1100ms cubic-bezier(.16,1,.3,1) both;
+    }
+    .ov-logo-effect.ov-logo-entered::after {
+      animation: ov-logo-shine 5800ms ease-in-out 1100ms infinite;
+      animation-play-state: paused;
+    }
+    .ov-logo-effect.ov-logo-in-view::after { animation-play-state: running; }
+    .ov-brand-tab-hidden .ov-logo-effect::after { animation-play-state: paused; }
+    @keyframes ov-logo-entrance {
+      from { opacity: 0; transform: translateY(18px) scale(.92); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes ov-logo-shine {
+      0%, 8% { opacity: 0; transform: translateX(-80%); }
+      13% { opacity: 1; }
+      34% { opacity: 1; transform: translateX(80%); }
+      40%, 100% { opacity: 0; transform: translateX(80%); }
+    }
+  </style>
+</head>
+<body>
+<div class="reading-progress" aria-hidden="true"></div>
+  <div class="topbar"><div class="container"><span>Seg–sex, 07:30–18:00 · Sáb, 07:00–12:00</span><span>Amargosa/BA · <strong>CNES 0505285</strong></span></div></div>
+  <header class="header"><div class="container nav">
+    <a class="brand" href="#inicio" aria-label="Odonto Vitta — início"><span class="ov-logo-effect"><img class="brand-logo" src="assets/odonto-vitta-logo.jpg" alt="Odonto Vitta — Centro Odontológico" width="150" height="150"></span></a>
+    <nav class="nav-links" id="menu"><a href="#tratamentos">Tratamentos</a><a href="#clinica">A clínica</a><a href="#localizacao">Localização</a><a href="https://www.instagram.com/odontovitta.amargosa" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/odontovitta.amargosa" target="_blank" rel="noopener">Facebook</a><a class="nav-cta" href="#agendar">Agendar avaliação</a></nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div></header>
+  <main>
+    <section class="hero" id="inicio"><div class="container">
+      <div class="eyebrow">Seu sorriso merece atenção completa</div>
+      <h1>Confiança para sorrir. <em>Cuidado para viver.</em></h1>
+      <p class="hero-copy">Odontologia completa em Amargosa, com acolhimento, planejamento individual e atenção em cada etapa do seu tratamento.</p>
+      <div class="hero-actions"><a class="btn btn-primary" href="#agendar">Solicitar avaliação <span class="arrow">→</span></a><a class="btn btn-ghost" href="https://wa.me/5575981085493?text=Olá%2C%20vim%20pelo%20site%20da%20Odonto%20Vitta%20e%20gostaria%20de%20agendar%20uma%20avaliação." target="_blank" rel="noopener">Falar no WhatsApp</a></div>
+      <div class="hero-trust"><div class="trust-item"><strong>Atendimento completo</strong><span>Diversas especialidades em um só lugar</span></div><div class="trust-line"></div><div class="trust-item"><strong>Em Amargosa</strong><span>Fácil acesso, no centro da cidade</span></div></div>
+    </div><div class="float-card"><div class="icon">◷</div><div><b>Horário ampliado</b><small>Segunda a sexta, até às 18h</small></div></div></section>
+    <section class="proof"><div class="container proof-grid"><div class="proof-intro"><strong>Cuidado que inspira segurança.</strong><span>Informação clara para você decidir com tranquilidade.</span></div><div class="proof-item"><b>CNES 0505285</b><span>Estabelecimento cadastrado</span></div><div class="proof-item"><b>Centro de Amargosa</b><span>Rua Antônio Edson Sampaio, 16</span></div><div class="proof-item"><b>Contato facilitado</b><span>Agendamento direto pelo WhatsApp</span></div></div></section>
+    <section class="treatments" id="tratamentos"><div class="container">
+      <div class="section-head"><div><div class="eyebrow">Cuidado para cada fase</div><h2>Um plano para o sorriso que você deseja.</h2></div><p>A avaliação clínica orienta o tratamento mais indicado para cada necessidade. Consulte disponibilidade e indicação com nossa equipe.</p></div>
+      <div class="treatment-grid">
+        <article class="treatment"><span class="num">01 — PREVENÇÃO</span><h3>Clínica geral</h3><p>Consultas, avaliação, limpeza e cuidados preventivos para manter a saúde bucal em dia.</p><a href="#agendar">Quero saber mais →</a></article>
+        <article class="treatment"><span class="num">02 — HARMONIA</span><h3>Ortodontia</h3><p>Planejamento para corrigir o alinhamento e a mordida, com acompanhamento contínuo.</p><a href="#agendar">Quero saber mais →</a></article>
+        <article class="treatment"><span class="num">03 — ESTÉTICA</span><h3>Clareamento</h3><p>Protocolos profissionais para valorizar o sorriso com segurança e naturalidade.</p><a href="#agendar">Quero saber mais →</a></article>
+        <article class="treatment"><span class="num">04 — REABILITAÇÃO</span><h3>Implantes e próteses</h3><p>Soluções planejadas para recuperar função, conforto e confiança ao sorrir.</p><a href="#agendar">Consultar atendimento →</a></article>
+        <article class="treatment"><span class="num">05 — RESTAURAÇÃO</span><h3>Endodontia</h3><p>Avaliação e cuidado de dentes comprometidos, buscando preservar a estrutura dental.</p><a href="#agendar">Consultar atendimento →</a></article>
+        <article class="treatment"><span class="num">06 — TODA A FAMÍLIA</span><h3>Odontopediatria</h3><p>Um primeiro contato mais leve e acolhedor para construir bons hábitos desde cedo.</p><a href="#agendar">Consultar atendimento →</a></article>
+      </div>
+    </div></section>
+    <section class="experience"><div class="container experience-grid"><div><div class="eyebrow">Sua jornada na Odonto Vitta</div><h2>Da primeira conversa ao seu novo sorriso.</h2><p class="lead">Você entende cada etapa antes de começar. Sem pressa, sem dúvidas e com um atendimento pensado para a sua realidade.</p></div><div class="steps"><article class="step"><b>01</b><div><h3>Solicite seu horário</h3><p>Envie seus dados pelo site e continue o atendimento pelo WhatsApp.</p></div></article><article class="step"><b>02</b><div><h3>Faça sua avaliação</h3><p>Converse sobre sua queixa, suas expectativas e receba orientação profissional.</p></div></article><article class="step"><b>03</b><div><h3>Receba seu planejamento</h3><p>Entenda possibilidades, etapas e prioridades para decidir com segurança.</p></div></article></div></div></section>
+    <section class="about" id="clinica"><div class="container about-grid"><div class="about-visual"><div class="arch"><span class="ov-logo-effect ov-logo-effect--arch"><img class="arch-logo" src="assets/odonto-vitta-logo.jpg" alt="Marca oficial Odonto Vitta" width="150" height="150" loading="lazy"></span><strong>Precisão no cuidado.<br>Leveza no atendimento.</strong></div><div class="visual-note"><span>CLÍNICA ODONTOLÓGICA<br>AMARGOSA · BAHIA</span><b>Odonto Vitta</b></div></div><div class="about-copy"><div class="eyebrow">Por que escolher a Odonto Vitta</div><h2>Cuidado próximo, do jeito que você precisa.</h2><p>Saúde bucal envolve confiança. Por isso, cada atendimento começa ouvindo você e transformando suas necessidades em um plano claro, responsável e possível.</p><ul class="checks"><li>Atendimento humanizado</li><li>Planejamento individual</li><li>Diversas especialidades</li><li>Localização central</li><li>Horários acessíveis</li><li>Contato pelo WhatsApp</li></ul><a class="text-link" href="https://www.instagram.com/odontovitta.amargosa" target="_blank" rel="noopener">Conheça nosso Instagram ↗</a></div></div></section>
+    <section class="booking" id="agendar"><div class="container"><div class="booking-wrap"><div class="booking-copy"><div class="eyebrow">Marcação online</div><h2>Vamos cuidar do seu sorriso?</h2><p>Preencha os dados ao lado. Ao enviar, sua solicitação será preparada e você continuará o contato diretamente com a equipe pelo WhatsApp.</p><div class="contact-list"><div class="contact-row"><div class="dot">☎</div><div><b>Amargosa</b><span>(75) 3634-1393 · (75) 98108-5493</span></div></div><div class="contact-row"><div class="dot">⌖</div><div><b>Endereço</b><span>Rua Antônio Edson Sampaio, 16 · Centro</span></div></div><div class="contact-row"><div class="dot">◷</div><div><b>Atendimento</b><span>Seg–sex 07:30–18:00 · Sáb 07:00–12:00</span></div></div></div></div><form class="booking-form" id="bookingForm"><h3>Solicite sua avaliação</h3><p>Solicitação de horário; confirmação feita pela equipe.</p><div class="form-grid"><div class="field"><label for="name">Seu nome</label><input id="name" name="name" autocomplete="name" required placeholder="Como podemos chamar você?"></div><div class="field"><label for="phone">Telefone com DDD</label><input id="phone" name="phone" inputmode="tel" autocomplete="tel" required placeholder="(75) 99999-9999"></div><div class="field full"><label for="interest">Qual atendimento procura?</label><select id="interest" name="interest" required><option value="">Selecione uma opção</option><option>Avaliação geral</option><option>Ortodontia / aparelho</option><option>Clareamento</option><option>Implante ou prótese</option><option>Tratamento de canal</option><option>Atendimento infantil</option><option>Outro atendimento</option></select></div><div class="field full"><label for="period">Melhor período</label><select id="period" name="period"><option>Sem preferência</option><option>Manhã</option><option>Tarde</option><option>Sábado pela manhã</option></select></div><div class="field full"><label for="message">Conte brevemente o que precisa <span style="font-weight:400;color:#718080">(opcional)</span></label><textarea id="message" name="message" placeholder="Ex.: quero avaliar um dente que está incomodando..."></textarea></div></div><button class="btn btn-primary" type="submit">Continuar pelo WhatsApp <span class="arrow">→</span></button><p class="privacy">Ao continuar, você será direcionado ao WhatsApp da clínica. O envio da mensagem só acontece após sua confirmação.</p><div class="form-status" id="formStatus" role="status">Tudo pronto. Abrindo o WhatsApp para você confirmar a mensagem…</div></form></div></div></section>
+    <section class="location" id="localizacao"><div class="container location-grid"><div><div class="eyebrow">Onde estamos</div><h2>No centro de Amargosa, perto de você.</h2><p class="address">Rua Antônio Edson Sampaio, 16<br>Centro · Amargosa/BA · CEP 45300-000</p><a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Rua+Antonio+Edson+Sampaio+16+Centro+Amargosa+BA" target="_blank" rel="noopener">Abrir rota no mapa <span class="arrow">↗</span></a><div class="hours"><div class="hour"><span>Segunda a sexta</span><b>07:30 – 18:00</b></div><div class="hour"><span>Sábado</span><b>07:00 – 12:00</b></div><div class="hour"><span>Domingo</span><b>Fechado</b></div></div></div><div class="map"><iframe title="Mapa da Odonto Vitta" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua%20Antonio%20Edson%20Sampaio%2016%20Amargosa%20BA&output=embed"></iframe><div class="map-card"><b>Odonto Vitta · Amargosa</b><span>Centro, Amargosa/BA</span><br><a href="https://www.google.com/maps/search/?api=1&query=Rua+Antonio+Edson+Sampaio+16+Centro+Amargosa+BA" target="_blank" rel="noopener">Ver como chegar →</a></div></div></div></section>
+  </main>
+  <footer><div class="container"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="#inicio"><span class="ov-logo-effect"><img class="brand-logo" src="assets/odonto-vitta-logo.jpg" alt="Odonto Vitta — Centro Odontológico" width="150" height="150"></span></a><p>Atendimento odontológico completo, próximo e responsável em Amargosa.</p></div><div><h4>Navegação</h4><div class="footer-links"><a href="#tratamentos">Tratamentos</a><a href="#clinica">A clínica</a><a href="#agendar">Agendar avaliação</a><a href="#localizacao">Localização</a></div></div><div><h4>Contato e redes</h4><div class="footer-links"><a href="tel:+557536341393">(75) 3634-1393</a><a href="https://wa.me/5575981085493" target="_blank" rel="noopener">(75) 98108-5493 · WhatsApp</a><a href="mailto:bfmaia@icloud.com">bfmaia@icloud.com</a><a href="https://www.instagram.com/odontovitta.amargosa" target="_blank" rel="noopener">Instagram · @odontovitta.amargosa</a><a href="https://www.facebook.com/odontovitta.amargosa" target="_blank" rel="noopener">Facebook · Odonto Vitta</a></div></div></div><div class="footer-bottom"><span>© <span id="year"></span> Odonto Vitta. Todos os direitos reservados.</span><span>CNES 0505285 · A indicação de tratamento depende de avaliação profissional.</span></div></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/5575981085493?text=Olá%2C%20vim%20pelo%20site%20da%20Odonto%20Vitta." target="_blank" rel="noopener" aria-label="Falar com a Odonto Vitta pelo WhatsApp"><img src="assets/whatsapp.png" width="40" height="40" alt="Contato pelo WhatsApp" title="Contato pelo WhatsApp"></a>
+  <button class="back-top" type="button" aria-label="Voltar ao início">↑</button>
+<script src="js/motion.js?v=6" defer></script>
+<script src="js/main.js?v=6" defer></script>
+
+<script id="odonto-brand-effects-script">
+(function () {
+  'use strict';
+  var marks = document.querySelectorAll('.ov-logo-effect');
+  function reveal(mark) {
+    mark.classList.add('ov-logo-entered', 'ov-logo-in-view');
+  }
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) reveal(entry.target);
+        else entry.target.classList.remove('ov-logo-in-view');
+      });
+    }, { threshold: 0.15 });
+    marks.forEach(function (mark) { observer.observe(mark); });
+  } else {
+    marks.forEach(reveal);
+  }
+  function syncVisibility() {
+    document.documentElement.classList.toggle('ov-brand-tab-hidden', document.hidden);
+  }
+  document.addEventListener('visibilitychange', syncVisibility);
+  syncVisibility();
+})();
+</script>
+</body>
+</html>
+
