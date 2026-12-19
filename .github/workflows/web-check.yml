@@ -1,0 +1,66 @@
+name: Web - syntax checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificar JavaScript externo e inline
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import subprocess
+          from pathlib import Path
+          from html.parser import HTMLParser
+
+          class Scripts(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=False)
+                  self.lines = []
+                  self.active = None
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'script':
+                      a = dict(attrs)
+                      kind = (a.get('type') or '').lower().strip()
+                      if 'src' not in a and kind in ('', 'module', 'text/javascript', 'application/javascript', 'text/ecmascript', 'application/ecmascript'):
+                          self.active = (kind, self.getpos()[0], [])
+              def handle_data(self, data):
+                  if self.active is not None:
+                      self.active[2].append(data)
+              def handle_endtag(self, tag):
+                  if tag == 'script' and self.active is not None:
+                      self.lines.append(self.active)
+                      self.active = None
+
+          paths = [Path(p.decode()) for p in subprocess.check_output(['git','ls-files','-z']).split(b'\0') if p]
+          count = 0
+          for p in paths:
+              if p.suffix.lower() in ('.js', '.mjs', '.cjs'):
+                  print(f'Checking {p}', flush=True)
+                  subprocess.run(['node','--check',str(p)], check=True)
+                  count += 1
+              elif p.suffix.lower() in ('.html','.htm'):
+                  parser = Scripts()
+                  parser.feed(p.read_text(encoding='utf-8-sig'))
+                  parser.close()
+                  for kind, line, parts in parser.lines:
+                      if not ''.join(parts).strip():
+                          continue
+                      print(f'Checking {p}:{line}', flush=True)
+                      subprocess.run(['node','--input-type=' + ('module' if kind == 'module' else 'commonjs'),'--check'], input=''.join(parts), text=True, check=True)
+                      count += 1
+          print(f'{count} scripts checked')
+          if count == 0:
+              raise SystemExit('Nenhum script JavaScript encontrado.')
+          PY
