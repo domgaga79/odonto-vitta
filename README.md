@@ -32,3 +32,26 @@ Para avaliar o projeto localmente, utilize um servidor compatível com a tecnolo
 ## Validação automatizada
 
 Verifica sintaxe JavaScript dos scripts versionados e dos scripts inline em HTML, usando Node.js 22. Não executa JavaScript, não valida layout, imagens ou funcionamento em navegador e não faz deploy. [Acompanhar execução](https://github.com/domgaga79/odonto-vitta/actions/workflows/web-check.yml).
+
+
+<!-- BACURI-COPYRIGHT-BEGIN -->
+
+## Direitos autorais e licenciamento
+
+**Copyright (c) 2026 Bacuri Digital - Iuri Abreu Garcia.**
+
+Todos os direitos reservados sobre o codigo
+proprietario de titularidade de seus autores.
+
+O uso comercial do codigo proprietario depende
+de autorizacao expressa ou licenciamento.
+
+Consulte [Direitos autorais](COPYRIGHT.md).
+
+Licencas de terceiros e direitos anteriormente
+concedidos permanecem respeitados.
+
+**Contratacao e demonstracoes:**
+https://bacuridigital.com
+
+<!-- BACURI-COPYRIGHT-END -->
