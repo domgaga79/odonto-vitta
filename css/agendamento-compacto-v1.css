@@ -1,0 +1,157 @@
+/* Odonto Vitta | agendamento compacto V1
+   Estilos limitados a #agendar; conteúdo e envio via WhatsApp preservados. */
+#agendar.booking {
+  padding: 16px 0 24px;
+  scroll-margin-top: calc(var(--ov-nav-height, 82px) + 10px);
+}
+
+#agendar .booking-wrap {
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  border-radius: 22px;
+}
+
+#agendar .booking-copy,
+#agendar .booking-form {
+  min-width: 0;
+  padding: 24px clamp(22px, 2.5vw, 34px);
+}
+
+#agendar .booking-copy .eyebrow {
+  font-size: .75rem;
+  line-height: 1.4;
+}
+
+#agendar .booking-copy h2 {
+  font-size: clamp(28px, 2.65vw, 38px);
+  line-height: 1.12;
+  margin: 10px 0 12px;
+}
+
+#agendar .booking-copy > p {
+  font-size: .9375rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+#agendar .contact-list {
+  margin-top: 18px;
+  gap: 10px;
+}
+
+#agendar .contact-row {
+  align-items: center;
+  gap: 10px;
+  line-height: 1.4;
+}
+
+#agendar .contact-row .dot {
+  width: 32px;
+  height: 32px;
+  font-size: .875rem;
+}
+
+#agendar .contact-row b {
+  font-size: .875rem;
+}
+
+#agendar .contact-row span {
+  font-size: .8125rem;
+  overflow-wrap: anywhere;
+}
+
+#agendar .booking-form h3 {
+  font-size: clamp(23px, 2vw, 28px);
+  line-height: 1.2;
+  margin: 0 0 5px;
+}
+
+#agendar .booking-form > p {
+  font-size: .9375rem;
+  line-height: 1.4;
+  margin: 0 0 13px;
+}
+
+#agendar .form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 12px;
+}
+
+#agendar .form-grid > .field {
+  min-width: 0;
+  gap: 4px;
+  grid-column: auto;
+}
+
+#agendar .form-grid > .field:last-child {
+  grid-column: 1 / -1;
+}
+
+#agendar .field label {
+  font-size: .84375rem;
+  line-height: 1.35;
+}
+
+#agendar .field input,
+#agendar .field select,
+#agendar .field textarea {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  border-radius: 9px;
+  padding: 9px 10px;
+  font-size: .9375rem;
+  line-height: 1.35;
+}
+
+#agendar .field input,
+#agendar .field select {
+  min-height: 44px;
+}
+
+#agendar .field textarea {
+  min-height: 68px;
+  resize: vertical;
+}
+
+#agendar .booking-form .btn {
+  margin-top: 12px;
+  min-height: 44px;
+  padding: 10px 16px;
+  font-size: .9375rem;
+  line-height: 1.35;
+}
+
+#agendar .booking-form > p.privacy {
+  margin: 8px 0 0;
+  font-size: .78125rem;
+  line-height: 1.45;
+}
+
+#agendar .form-status {
+  margin-top: 9px;
+  padding: 8px 10px;
+}
+
+@media (min-width: 901px) and (max-height: 740px) {
+  #agendar.booking { padding-block: 12px 20px; }
+  #agendar .booking-copy,
+  #agendar .booking-form { padding-block: 20px; }
+  #agendar .booking-copy h2 { font-size: clamp(28px, 2.5vw, 34px); }
+}
+
+@media (max-width: 900px) {
+  #agendar.booking { padding: 20px 0 28px; }
+  #agendar .booking-wrap { grid-template-columns: minmax(0, 1fr); }
+  #agendar .booking-copy,
+  #agendar .booking-form { padding: 22px; }
+}
+
+@media (max-width: 620px) {
+  #agendar .booking-wrap { border-radius: 16px; }
+  #agendar .booking-copy,
+  #agendar .booking-form { padding: 18px; }
+  #agendar .form-grid { grid-template-columns: minmax(0, 1fr); }
+  #agendar .field input,
+  #agendar .field select,
+  #agendar .field textarea { font-size: 16px; }
+}
