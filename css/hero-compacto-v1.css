@@ -1,0 +1,100 @@
+/* Odonto Vitta | abertura compacta V1
+   Mantém o conteúdo original, sem cortes por altura fixa. */
+:root {
+  --ov-topbar-height: 30px;
+  --ov-nav-height: 82px;
+}
+
+.topbar .container { height: var(--ov-topbar-height); }
+.header:not(.scrolled) { top: var(--ov-topbar-height); }
+.header .nav { height: var(--ov-nav-height); }
+.header .ov-logo-effect > .brand-logo {
+  width: 116px;
+  height: 76px;
+  object-fit: contain;
+}
+section[id] { scroll-margin-top: calc(var(--ov-nav-height) + 16px); }
+
+#inicio.hero {
+  box-sizing: border-box;
+  padding: calc(var(--ov-nav-height) + 18px) 0 24px;
+  min-height: min(650px, calc(100vh - var(--ov-topbar-height)));
+  min-height: min(650px, calc(100svh - var(--ov-topbar-height)));
+  display: flex;
+  align-items: center;
+}
+#inicio.hero > .container { padding-top: 0; }
+#inicio.hero .eyebrow { font-size: .75rem; line-height: 1.4; margin-bottom: 10px; }
+#inicio.hero h1 {
+  font-size: clamp(34px, min(4vw, 6.8vh), 54px);
+  line-height: 1.08;
+  max-width: 660px;
+}
+#inicio.hero h1 em { display: block; }
+#inicio.hero .hero-copy {
+  max-width: 620px;
+  font-size: clamp(15px, 1.2vw, 17px);
+  line-height: 1.5;
+  margin: 12px 0 15px;
+}
+#inicio.hero .hero-actions { gap: 8px; }
+#inicio.hero .hero-actions .btn {
+  font-size: .875rem;
+  line-height: 1.35;
+  min-height: 44px;
+  padding: 10px 17px;
+}
+#inicio.hero .hero-review-badge {
+  margin-top: 12px;
+  padding: 7px 12px;
+  gap: 8px;
+  font-size: .8125rem;
+  line-height: 1.4;
+  border-radius: 12px;
+}
+#inicio.hero .hero-review-badge strong { font-size: .9375rem; }
+#inicio.hero .hero-review-stars { font-size: 1rem; letter-spacing: 1px; }
+#inicio.hero .hero-trust {
+  margin-top: 14px;
+  gap: 20px;
+  line-height: 1.35;
+}
+#inicio.hero .trust-item strong { font-size: .9375rem; }
+#inicio.hero .trust-item span { font-size: .8125rem; }
+#inicio.hero .trust-line { height: 32px; flex: 0 0 1px; }
+#inicio.hero .float-card {
+  bottom: 20px;
+  padding: 11px 14px;
+  gap: 10px;
+  border-radius: 14px;
+  line-height: 1.4;
+  z-index: 3;
+}
+#inicio.hero .float-card b { font-size: .9375rem; }
+#inicio.hero .float-card small { font-size: .8125rem; }
+#inicio.hero .float-card .icon { width: 34px; height: 34px; flex-shrink: 0; font-size: 1.125rem; }
+
+@media (min-width: 901px) and (max-height: 740px) {
+  :root { --ov-nav-height: 76px; }
+  .header .ov-logo-effect > .brand-logo { width: 108px; height: 70px; }
+  #inicio.hero { padding-top: calc(var(--ov-nav-height) + 14px); padding-bottom: 18px; }
+  #inicio.hero h1 { font-size: clamp(32px, min(3.9vw, 6.8vh), 47px); }
+  #inicio.hero .hero-copy { margin: 10px 0 12px; }
+  #inicio.hero .hero-review-badge { margin-top: 10px; }
+  #inicio.hero .hero-trust { margin-top: 12px; }
+  #inicio.hero .float-card { bottom: 14px; }
+}
+@media (max-width: 900px) {
+  :root { --ov-nav-height: 78px; }
+  .header .ov-logo-effect > .brand-logo { width: 112px; height: 72px; }
+  .header .nav-links { padding-top: calc(var(--ov-nav-height) + var(--ov-topbar-height) + 16px); }
+  #inicio.hero { display: block; min-height: 0; padding-top: calc(var(--ov-nav-height) + 24px); padding-bottom: 28px; }
+  #inicio.hero h1 { font-size: clamp(32px, 6vw, 45px); }
+  #inicio.hero .hero-trust { flex-wrap: wrap; gap: 14px; }
+}
+@media (max-width: 620px) {
+  #inicio.hero h1 { font-size: clamp(29px, 7.6vw, 39px); }
+  #inicio.hero .hero-copy { font-size: 15px; line-height: 1.5; }
+  #inicio.hero .hero-review-badge { gap: 6px; }
+  #inicio.hero .hero-trust { gap: 12px; }
+}
